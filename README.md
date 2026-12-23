@@ -84,6 +84,7 @@ Whether you're building a YouTube channel, growing on TikTok, writing newsletter
 - [Buffer](https://buffer.com/) — Simple social media scheduling and analytics.
 - [Later](https://later.com/) — Visual content calendar, especially strong for Instagram.
 - [Hootsuite](https://www.hootsuite.com/) — Enterprise social media management platform.
+- [Overdrive Lab Agent](https://overdrivelab.com/agents) — Draft posts in a brand's voice, review them, and schedule publishing from compatible AI apps.
 - [Typefully](https://typefully.com/) — Twitter/X thread composer and scheduler with analytics.
 - [Publer](https://publer.io/) — Multi-platform scheduling with AI caption generation.
 
